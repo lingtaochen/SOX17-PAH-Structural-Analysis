@@ -1,0 +1,39 @@
+# Local tooling
+/.idea/
+/.venv/
+/.venv-sox17/
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Original analysis archive at the project root
+/all_frames_distances/
+/combined_trajectory/
+/energy_csv/
+/energy_files/
+/energy_plots/
+/RG_plots/
+/RMSD_plots/
+/RMSF_plots/
+/energy_together.py
+/energy_together_moving_avg.py
+/energy_together_moving_avg_v2.py
+/extract_energy.py
+/plt_energy_v3.py
+/Radius_of_Gyration.py
+/Radius_of_Gyration_v2.py
+/RMSD.py
+/RMSD_4plot.py
+/RMSD_v2.py
+/RMSF.py
+/RMSF_4plot.py
+
+# Generated analysis and simulation files
+/analysis_outputs/
+/simulation/output_pdb_files/
+/simulation/output_dcd_files/
+/simulation/output_energy_files/
+/simulation/fixed_structure_*.pdb
+*.dcd
+*.chk
