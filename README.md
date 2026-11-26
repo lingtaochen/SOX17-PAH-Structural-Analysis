@@ -70,7 +70,7 @@ This computational package contains the saved plots for Figures 4–7 and the st
 
 ```bibtex
 @inproceedings{chen2026mechanistic,
-  title={Mechanistic Validation and Structural Analysis of {PAH}-Associated {SOX17} for Real-World Relevance},
+  title={Mechanistic Validation and Structural Analysis of PAH-Associated SOX17 for Real-World Relevance},
   author={Chen, Lingtao and Deng, Yuling and Dai, Zhiyu and Niu, Shuteng and Tao, Cui and Nasif, Kazi Fahim Ahmad and Deng, Bobin and Xie, Yixin},
   booktitle={2026 IEEE 14th International Conference on Healthcare Informatics (ICHI)},
   pages={574--581},
